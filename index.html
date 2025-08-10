@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Keerthiraj | Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Keerthiraj</h1>
+      <nav>
+        <ul>
+           <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#skills">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#resume">Resume</a></li>
+        </ul>
+      </nav>
+      <button id="toggleTheme">🌙 Dark Mode</button>
+    </div>
+  </header>
+
+ <section id="home" class="section home-section">
+  <div class="home-container">
+    <div class="home-text">
+      <h2 id="greeting">Hi, I'm Keerthiraj</h2>
+      <p>A passionate Computer Science student and Developer</p>
+    </div>
+    <div class="home-gif">
+     <script type="module" src="https://unpkg.com/@lottiefiles/dotlottie-wc@latest/dist/dotlottie-wc.js"></script>
+     <dotlottie-wc
+     src="Programmer.json"
+     autoplay
+     loop
+     style="width: 500px; height: 500px;">
+</dotlottie-wc>
+
+    </div>
+  </div>
+
+  <ul class="bg-circles">
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+  </ul>
+</section>
+
+<section id="about" class="section about-section">
+  <h2>About Me</h2>
+  <div class="about-content">
+    <img src="profile.jfif" alt="Keerthiraj" class="profile-pic" />
+    <div class="about-text">
+      <h3>Hello! I'm Keerthiraj 👋</h3>
+      <p>
+        I'm currently pursuing my M.Sc. in Computer Science. I enjoy building full-stack web applications, exploring AI projects, and working with new technologies like NestJS and React. I also have hands-on experience in electrical and plumbing work, which shows my diverse skill set and adaptability.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="project-section">
+
+  <section  class="section">
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li>C</li>
+      <li>Java</li>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>NestJS</li>
+      <li>React</li>
+    </ul>
+  </section>
+  
+  <section class="section">
+    <h2>Projects</h2>
+
+    <div class="project-card">
+      <img src="https://www.cflowapps.com/wp-content/uploads/2024/08/Approval-Matrix20243928120841.jpg" alt="Dynamic Approval System" />
+      <div class="project-text">
+        <h3>Dynamic Approval System</h3>
+        <p>Gold Manufacturing Platform using NestJS & React</p>
+      </div>
+    </div>
+    
+    <div class="project-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0iMJUbHnEiyXUXPdgz6Vht77_gGF8lgCvlg&s" alt="CAPTCHA Bypass Detection" />
+      <div class="project-text">
+        <h3>CAPTCHA Bypass Detection</h3>
+        <p>Uses AI to detect bots using classification models</p>
+      </div>
+    </div>
+  </section>
+</section>
+  
+  <section id="resume" class="section resume-section" >
+    <div>
+      <h2>Download Resume</h2>
+      <a href="Keerthiraj resume .pdf" download class="download-btn">Resume (PDF)</a>
+    </div>
+  </section>
+
+ 
+  <footer>
+    <p>© 2025 Keerthiraj. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
