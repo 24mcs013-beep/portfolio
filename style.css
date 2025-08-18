@@ -37,7 +37,10 @@ a {
 header {
   background-color: var(--card-bg);
   padding: 1rem 0;
-  border-bottom: 1px solid #333;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 999;
 }
 
 .container {
